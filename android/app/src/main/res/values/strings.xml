@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Replace the value below with the key from your own Google Cloud project.
+         Google Maps shows a blank grid until you do. Steps are in the README. -->
+    <string name="google_maps_api_key">REPLACE_WITH_YOUR_GOOGLE_MAPS_API_KEY</string>
+</resources>

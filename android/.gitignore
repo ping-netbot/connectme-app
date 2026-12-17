@@ -1,0 +1,13 @@
+/.gradle
+/captures/
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+
+# The Gradle wrapper (gradlew, gradlew.bat, gradle-wrapper.jar) is committed on
+# purpose so a fresh clone builds without regenerating the platform folder.
+
+key.properties
+**/*.keystore
+**/*.jks
+**/google-services.json
